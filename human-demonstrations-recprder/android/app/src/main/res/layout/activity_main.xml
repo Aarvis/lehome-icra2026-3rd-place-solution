@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:background="#08141B"
+  android:fillViewport="true">
+
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+      android:id="@+id/titleText"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Lehome Camera Companion"
+      android:textColor="#FFF7EF"
+      android:textSize="28sp"
+      android:textStyle="bold" />
+
+    <TextView
+      android:id="@+id/bodyText"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="10dp"
+      android:lineSpacingExtra="4dp"
+      android:text="Keep this app open on the phone. The laptop site controls camera selection and recording over USB."
+      android:textColor="#B7C2CA"
+      android:textSize="15sp" />
+
+    <Button
+      android:id="@+id/permissionButton"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="20dp"
+      android:text="@string/grant_camera_access" />
+
+    <Button
+      android:id="@+id/restartServerButton"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="10dp"
+      android:text="@string/restart_server" />
+
+    <TextView
+      android:id="@+id/statusText"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="20dp"
+      android:background="#13222A"
+      android:padding="16dp"
+      android:textColor="#FFF7EF"
+      android:textIsSelectable="true"
+      android:textSize="14sp" />
+  </LinearLayout>
+</ScrollView>

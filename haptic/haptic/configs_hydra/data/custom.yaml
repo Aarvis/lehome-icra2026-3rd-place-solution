@@ -1,0 +1,4 @@
+name: custom
+video_dir: assets/examples
+video_list: null
+recursive: true

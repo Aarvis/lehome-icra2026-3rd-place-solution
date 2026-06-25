@@ -1,0 +1,26 @@
+{
+  "dataset": {
+    "episode_json_dir": "../../OnlineRL/action_horizon_mc",
+    "project_root": "../../.."
+  },
+  "training": {
+    "save_dir": "../../../outputs/critic/image_convnext",
+    "backbone_name": "convnext_tiny",
+    "pretrained_backbone": true,
+    "freeze_backbone": true,
+    "batch_size": 8,
+    "epochs": 10,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "val_split": 0.1,
+    "num_workers": 0,
+    "seed": 42,
+    "loss": "huber",
+    "device": "cuda",
+    "log_every_n_steps": 100,
+    "eval_every_n_steps": 1000,
+    "save_checkpoint_every_n_steps": 0,
+    "save_checkpoint_at_steps": [],
+    "mixed_precision": "bf16"
+  }
+}

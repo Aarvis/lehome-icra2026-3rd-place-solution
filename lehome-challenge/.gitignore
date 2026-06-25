@@ -1,0 +1,111 @@
+# C++
+**/cmake-build*/
+**/build*/
+**/*.so
+**/*.log*
+
+# Omniverse
+**/*.dmp
+**/.thumbs
+
+# No USD files allowed in the repo
+**/*.usd
+**/*.usda
+**/*.usdc
+**/*.usdz
+
+# Python
+.DS_Store
+**/*.egg-info/
+**/__pycache__/
+**/.pytest_cache/
+**/.cache/
+**/*.pyc
+**/*.pb
+
+# Docker/Singularity
+**/*.sif
+docker/cluster/exports/
+docker/.container.cfg
+
+# IDE
+**/.idea/
+**/.vscode/
+
+# Outputs
+logs
+**/output/*
+**/outputs/*
+**/Outputs/*
+**/videos/*
+**/wandb/*
+**/.neptune/*
+docker/artifacts/
+*.tmp
+
+# Doc Outputs
+**/docs/_build/*
+**/generated/*
+
+# Isaac-Sim packman
+_isaac_sim*
+_repo
+_build
+.lastformat
+
+# RL-Games
+**/runs/*
+**/logs/*
+**/recordings/*
+
+# Pre-Trained Checkpoints
+/.pretrained_checkpoints/
+
+# Teleop Recorded Dataset
+
+# Tests
+tests/
+
+# Docker history
+.isaac-lab-docker-history
+
+outputs/*
+
+# Public release hygiene
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.engine
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.npy
+*.npz
+*.parquet
+*.jsonl
+Assets/**
+!Assets/.gitignore
+third_party/**
+!third_party/.gitignore
+Datasets/example/**
+Datasets/record/**
+Datasets/replay_stored/**
+Datasets/all_episode_exports/**
+Datasets/all_garment_type_exports/**
+dik_solver_workflow/output/**
+dik_solver_workflow/outputs/**
+dik_solver_workflow/plot_test/**

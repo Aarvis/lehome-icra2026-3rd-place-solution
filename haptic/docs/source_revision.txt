@@ -1,0 +1,8 @@
+Source repository reference used for this public-release cleanup:
+
+- upstream branch: main
+- source HEAD: eb57217ea0fbb5483d92f11f9857aa343fab0540
+
+The public-release working tree was intentionally detached from the cloned Git
+history after cleanup so removed secrets, private artifacts, and missing LFS
+objects are not preserved in the release metadata.

@@ -1,0 +1,9 @@
+numpy
+pandas
+pyarrow
+tqdm
+Pillow
+imageio
+imageio-ffmpeg
+matplotlib
+opencv-python-headless

@@ -1,0 +1,41 @@
+{
+  "dataset": {
+    "episode_json_dir": "../../all_episode_exports/four_types_merged/chunk-000__file-000/json_with_rewards",
+    "val_episode_json_dir": "",
+    "target_key": "critic.monte_carlo_return",
+    "recursive": true
+  },
+  "training": {
+    "save_dir": "../../../outputs/critic/transformer",
+    "batch_size": 128,
+    "epochs": 30,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0005,
+    "val_split": 0.1,
+    "num_workers": 4,
+    "seed": 42,
+    "loss": "huber",
+    "device": "cuda",
+    "log_every_n_steps": 20,
+    "eval_every_n_steps": 100,
+    "save_checkpoint_every_n_steps": 1000
+  },
+  "model": {
+    "latent_dim": 1024,
+    "action_dim": 16,
+    "state_dim": 16,
+    "action_horizon": 10,
+    "token_dim": 256,
+    "num_layers": 4,
+    "num_heads": 8,
+    "dropout": 0.1
+  },
+  "wandb": {
+    "enabled": false,
+    "api_key": "",
+    "project": "lehome-transformer-critic",
+    "entity": "",
+    "run_name": "",
+    "tags": []
+  }
+}

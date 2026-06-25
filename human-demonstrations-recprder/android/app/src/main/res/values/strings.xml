@@ -1,0 +1,5 @@
+<resources>
+  <string name="app_name">Lehome Camera Companion</string>
+  <string name="grant_camera_access">Grant Camera Access</string>
+  <string name="restart_server">Restart Local Server</string>
+</resources>

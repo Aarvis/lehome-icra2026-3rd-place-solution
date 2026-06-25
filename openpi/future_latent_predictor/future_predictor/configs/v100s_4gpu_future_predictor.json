@@ -1,0 +1,77 @@
+{
+  "data": {
+    "data_root": "data/future_latent_embeddings",
+    "include_datasets": [],
+    "cameras": ["top", "right_wrist", "left_wrist"],
+    "embedding_shape": [256, 2048],
+    "val_fraction": 0.02,
+    "dataset_weights": {
+      "local__lehome_robot_sim_all_garment_round2_data": 0.15,
+      "local__lehome_robot_real_all_garment_round2_data": 1.0
+    },
+    "shuffle_files": true,
+    "shuffle_rows": true
+  },
+  "resampler": {
+    "checkpoint_path": "runs/future_latent/resampler_autoencoder/resampler_encoder_latest.pt",
+    "model": {
+      "cameras": ["top", "right_wrist", "left_wrist"],
+      "input_tokens": 256,
+      "input_dim": 2048,
+      "latent_tokens": 24,
+      "latent_dim": 512,
+      "encoder_layers": 2,
+      "decoder_layers": 2,
+      "num_heads": 16,
+      "mlp_ratio": 4.0,
+      "dropout": 0.0
+    }
+  },
+  "model": {
+    "state_dim": null,
+    "cameras": ["top", "right_wrist", "left_wrist"],
+    "latent_tokens": 24,
+    "latent_dim": 512,
+    "num_state_tokens": 4,
+    "state_hidden_dim": 1024,
+    "transformer_layers": 6,
+    "num_heads": 16,
+    "mlp_ratio": 4.0,
+    "dropout": 0.0,
+    "predict_residual": true
+  },
+  "loss": {
+    "mse_weight": 1.0,
+    "cosine_weight": 0.1,
+    "delta_weight": 0.0
+  },
+  "training": {
+    "output_dir": "runs/future_latent/future_predictor",
+    "epochs": 10,
+    "steps_per_epoch": 1500,
+    "batch_size_per_gpu": 8,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "adam_betas": [0.9, 0.95],
+    "warmup_steps": 500,
+    "min_lr_ratio": 0.05,
+    "clip_grad_norm": 1.0,
+    "precision": "fp16",
+    "num_workers": 0,
+    "val_num_workers": 0,
+    "val_every_steps": 500,
+    "val_batches": 100,
+    "pin_memory": true,
+    "save_every_epochs": 1,
+    "log_every_steps": 20,
+    "seed": 42
+  },
+  "wandb": {
+    "enabled": false,
+    "project": "lehome-future-latent",
+    "entity": "",
+    "name": "future_predictor_v1",
+    "token": ""
+  }
+}

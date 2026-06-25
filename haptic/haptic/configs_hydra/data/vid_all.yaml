@@ -1,0 +1,6 @@
+name: vid_all
+
+# Training currently reads dataset composition from
+# haptic/configs_hydra/experiment/haptic_vit_transformer.yaml and the dataset
+# definitions in haptic/configs/datasets_tar.yaml. This file exists so the
+# Hydra default list remains valid in a clean public checkout.

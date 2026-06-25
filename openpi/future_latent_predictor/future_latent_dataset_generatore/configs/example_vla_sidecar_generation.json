@@ -1,0 +1,24 @@
+{
+  "config_name": "pi05_lehome_camera_cv_multi_cotrain_robot_finetune_future_latent",
+  "embedding_dataset_roots": [
+    "data/future_latent_embeddings"
+  ],
+  "output_dir": "runs/future_latent/vla_future_latent_sidecar",
+  "resampler_checkpoint": "runs/future_latent/resampler_autoencoder/resampler_encoder_latest.pt",
+  "future_predictor_checkpoint": "runs/future_latent/future_predictor/future_predictor_latest.pt",
+  "future_offset": 5,
+  "cameras": [
+    "top",
+    "right_wrist",
+    "left_wrist"
+  ],
+  "batch_size": 64,
+  "shard_size": 1024,
+  "num_gpu_workers": "auto",
+  "dtype": "float16",
+  "precision": "fp16",
+  "skip_existing": true,
+  "duplicate_dataset_policy": "error",
+  "write_current_latents": false,
+  "max_rows_per_dataset": null
+}

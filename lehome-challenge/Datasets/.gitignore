@@ -1,0 +1,15 @@
+*
+!.gitignore
+!*/
+!*.py
+!**/*.py
+!OnlineRL/config.json
+!OnlineRL/Critic/critic_train_config.example.json
+!OnlineRL/TransformerCritic/critic_train_config.example.json
+!OnlineRL/TemporalTransformerCritic/critic_train_config.example.json
+!OnlineRL/PPO_Critic/ppo_train_config.example.json
+!RL/
+!RL/Critic_Model/critic_train_config.example.json
+RL/Dataset
+Online/Dataset
+Online/Dataset*

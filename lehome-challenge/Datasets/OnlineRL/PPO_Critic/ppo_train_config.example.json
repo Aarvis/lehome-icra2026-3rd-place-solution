@@ -1,0 +1,60 @@
+{
+  "dataset": {
+    "episode_json_dir": "../ppo_rollouts_mc",
+    "recursive": true,
+    "return_key": "critic.monte_carlo_return"
+  },
+  "training": {
+    "save_dir": "../../../outputs/ppo_heads/default",
+    "batch_size": 128,
+    "epochs": 30,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0001,
+    "val_split": 0.1,
+    "num_workers": 0,
+    "seed": 78,
+    "device": "cuda",
+    "mixed_precision": "bf16",
+    "clip_eps": 0.2,
+    "value_coef": 0.5,
+    "entropy_coef": 0.005,
+    "delta_coef": 0.001,
+    "grad_clip_norm": 1.0,
+    "advantage_normalize": true,
+    "log_every_n_steps": 20,
+    "eval_every_n_steps": 100,
+    "save_every_epochs": 5,
+    "save_checkpoint_every_n_steps": 1000,
+    "best_selection": {
+      "enabled": true,
+      "min_approx_kl": 0.003,
+      "target_approx_kl": 0.02,
+      "max_approx_kl": 0.05,
+      "target_clip_fraction": 0.25,
+      "max_clip_fraction": 0.4,
+      "target_ratio_max": 1.8,
+      "max_ratio_max": 2.0,
+      "min_explained_variance": 0.55,
+      "target_explained_variance": 0.6,
+      "max_value_loss": 0.015
+    }
+  },
+  "model": {
+    "token_dim": 256,
+    "num_layers": 4,
+    "num_heads": 8,
+    "mlp_ratio": 2.0,
+    "dropout": 0.0,
+    "log_std_init": -0.5,
+    "min_log_std": -5.0,
+    "max_log_std": 1.0
+  },
+  "wandb": {
+    "enabled": false,
+    "api_key": "",
+    "project": "lehome-ppo-heads",
+    "entity": "",
+    "run_name": "",
+    "tags": []
+  }
+}
