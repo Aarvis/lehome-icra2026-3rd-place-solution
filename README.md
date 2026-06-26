@@ -2,9 +2,7 @@
 
 This repository is the consolidated implementation release for my 3rd place solution in the LeHome Challenge at ICRA 2026.
 
-It bundles the main components used in the solution workflow described by the [implementation report](https://aarvis.github.io/lehome2026/), from data collection and perception to dataset preparation, policy training, and simulation-side evaluation:
-
-**Future-Conditioned Co-Training for Robotic Garment Folding with Limited Teleoperation Data and No Robot Access**
+It bundles the main components used in the solution workflow described by the [implementation report](https://aarvis.github.io/lehome2026/), from data collection and perception to dataset preparation, policy training, and simulation-side evaluation.
 
 The [implementation report](https://aarvis.github.io/lehome2026/) is the main narrative guide for this release. This repository is the code and artifact index that maps each component of the solution to its corresponding implementation folder.
 
