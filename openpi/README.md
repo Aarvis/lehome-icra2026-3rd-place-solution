@@ -1,6 +1,6 @@
 # LeHome OpenPI Fork
 
-This repository is a cleaned OpenPI fork used for the LeHome garment-folding experiments described in the production preprint, "Future-Conditioned Co-Training for Robotic Garment Folding with Limited Teleoperation Data and No Robot Access."
+This repository is a cleaned OpenPI fork used for the LeHome garment-folding experiments described in the [implementation report](https://aarvis.github.io/lehome2026/), "Future-Conditioned Co-Training for Robotic Garment Folding with Limited Teleoperation Data and No Robot Access."
 
 It keeps the upstream OpenPI training and serving stack, then adds the LeHome-specific pieces:
 
@@ -19,7 +19,7 @@ This release is LeHome-focused. Heavy upstream `third_party` submodules and gene
 ## Competition Release Links
 
 - Parent repository overview: [LeHome Challenge ICRA 2026 release](../README.md)
-- Implementation article: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
+- Implementation report: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
 - Hugging Face datasets and model weights: [LeHome 2026 3rd place release collection](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
 - Contact: [aakashjarvis1@gmail.com](mailto:aakashjarvis1@gmail.com)
 
@@ -201,7 +201,7 @@ Dataset names in the checked-in configs are local LeRobot names. If you publish 
 
 ## Future-Latent Pipeline
 
-The preprint future-latent path has four stages:
+The implementation-report future-latent path has four stages:
 
 1. Generate pi0.5 image embedding rows from a trained VLA checkpoint.
 2. Train a compact resampler autoencoder.
@@ -341,7 +341,7 @@ uv run scripts/serve_policy.py \
 
 ## Optional Critic Reranking
 
-The critic reranker is an offline RL-style side experiment from the preprint. It samples multiple action chunks, scores them with a trained critic, and serves the best chunk.
+The critic reranker is an offline RL-style side experiment from the implementation report. It samples multiple action chunks, scores them with a trained critic, and serves the best chunk.
 
 ```bash
 uv run scripts/multi_best_sample_serve_policy.py \
@@ -369,7 +369,7 @@ The critic training code and rollout dataset preparation live in the LeHome Chal
 - The expected training ladder is: state-conditioned robot baseline, weighted human/simulation/real-robot co-training, future-latent sidecar generation, and future-latent VLA fine-tuning.
 - Normalization stats are checkpoint assets. Recompute them after changing dataset composition, masks, sample weights, or repo ids.
 - Use fixed dataset versions and record the exact checkpoint step used for simulation evaluation.
-- The preprint reports local simulation evaluations using the organizer-provided LeHome simulation environment; real-world finals behavior depends on the organizer hardware setup and is not reproduced by this repo alone.
+- The implementation report describes local simulation evaluations using the organizer-provided LeHome simulation environment; real-world finals behavior depends on the organizer hardware setup and is not reproduced by this repo alone.
 
 ## Validation Utilities
 
@@ -403,14 +403,14 @@ Generated outputs should stay out of git.
 
 ## Citation
 
-If you use this implementation, cite the accompanying preprint when it is available:
+If you use this implementation, cite the accompanying [implementation report](https://aarvis.github.io/lehome2026/):
 
 ```bibtex
 @misc{lehome_openpi_future_conditioned_cotraining,
   title = {Future-Conditioned Co-Training for Robotic Garment Folding with Limited Teleoperation Data and No Robot Access},
   author = {Author information to be added},
   year = {2026},
-  note = {Preprint}
+  note = {Implementation report: https://aarvis.github.io/lehome2026/}
 }
 ```
 

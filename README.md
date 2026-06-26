@@ -2,15 +2,15 @@
 
 This repository is the consolidated implementation release for my 3rd place solution in the LeHome Challenge at ICRA 2026.
 
-It bundles the main components used in the solution workflow described by the production preprint, from data collection and perception to dataset preparation, policy training, and simulation-side evaluation:
+It bundles the main components used in the solution workflow described by the [implementation report](https://aarvis.github.io/lehome2026/), from data collection and perception to dataset preparation, policy training, and simulation-side evaluation:
 
 **Future-Conditioned Co-Training for Robotic Garment Folding with Limited Teleoperation Data and No Robot Access**
 
-The production preprint should be treated as the main narrative guide for this release. This repository is the code and artifact index that maps each component of the solution to its corresponding implementation folder.
+The [implementation report](https://aarvis.github.io/lehome2026/) is the main narrative guide for this release. This repository is the code and artifact index that maps each component of the solution to its corresponding implementation folder.
 
 ## Quick Links
 
-- Implementation article: [Pushing Robotic Garment Folding Further with Limited Teleop Data and No Robot Access](https://aarvis.github.io/lehome2026/)
+- Implementation report: [Pushing Robotic Garment Folding Further with Limited Teleop Data and No Robot Access](https://aarvis.github.io/lehome2026/)
 - Hugging Face datasets and model weights: [LeHome 2026 3rd place release collection](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
 - Contact: [aakashjarvis1@gmail.com](mailto:aakashjarvis1@gmail.com)
 
@@ -26,7 +26,7 @@ The production preprint should be treated as the main narrative guide for this r
 
 ## How To Read This Release
 
-1. Start with the [implementation article](https://aarvis.github.io/lehome2026/) for the research framing, claims, results, and limitations.
+1. Start with the [implementation report](https://aarvis.github.io/lehome2026/) for the research framing, claims, results, and limitations.
 2. Read [lehome-challenge](./lehome-challenge) to understand the challenge environment, evaluation flow, and pose-conversion tooling.
 3. Read [openpi](./openpi) for the main policy training and serving implementation.
 4. Use [dataset_prep_and_tests](./dataset_prep_and_tests) to trace how simulation, real-robot, and pretrain datasets were prepared for training.

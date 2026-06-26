@@ -1,6 +1,6 @@
 # LeHome Round 2 Dataset Preparation and Validation
 
-This repository contains the dataset preparation, normalization, restructuring, and validation utilities used to align the LeHome round 2 datasets with the production preprint.
+This repository contains the dataset preparation, normalization, restructuring, and validation utilities used to align the LeHome round 2 datasets with the [implementation report](https://aarvis.github.io/lehome2026/).
 
 The scope of this repository is intentionally narrow:
 
@@ -11,7 +11,7 @@ The scope of this repository is intentionally narrow:
 ## Competition Release Links
 
 - Parent repository overview: [LeHome Challenge ICRA 2026 release](../README.md)
-- Implementation article: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
+- Implementation report: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
 - Hugging Face datasets and model weights: [LeHome 2026 3rd place release collection](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
 - Contact: [aakashjarvis1@gmail.com](mailto:aakashjarvis1@gmail.com)
 
@@ -96,11 +96,11 @@ Expected formats:
 
 - `sim_dataset`: LeRobot dataset with 12D joint `observation.state` and `actions`, plus embedded `top_rgb`, `left_rgb`, and `right_rgb` images.
 - `pretrain_dataset`: LeRobot dataset already expressed in 16D camera-frame pose space, with top-view images and pose actions.
-- `real_dataset`: organizer-provided real-robot data that is progressively renamed, split, converted, and resized into the same policy-facing structure used by the preprint.
+- `real_dataset`: organizer-provided real-robot data that is progressively renamed, split, converted, and resized into the same policy-facing structure used by the implementation report.
 
 ## Dataset Preparation Workflow
 
-The preprint-aligned preparation order is:
+The implementation-report preparation order is:
 
 1. Split the merged real dataset into one parquet per episode.
 2. Rename real dataset keys into the OpenPI camera-CV field names if needed.
@@ -263,11 +263,11 @@ uv run torchrun --standalone --nproc_per_node=4 \
 
 ## Reproducibility Notes
 
-- This release keeps the code paths used for the preprint-aligned dataset contract: FK/DIK roundtrips, quaternion continuity checks, visual inspection, top-camera rotation fixes, quantile scaling, and real-data restructuring.
+- This release keeps the code paths used for the implementation-report dataset contract: FK/DIK roundtrips, quaternion continuity checks, visual inspection, top-camera rotation fixes, quantile scaling, and real-data restructuring.
 - Datasets, checkpoints, and remote assets are intentionally excluded.
 - Some scripts rewrite datasets in place. Work on disposable copies, not on your only raw export.
 - The default artifact outputs are now under `artifacts/`, so validation runs do not pollute the dataset roots.
 
 ## Citation
 
-If you use this repository, cite the production preprint and the companion OpenPI implementation once the public bibliography entry is finalized.
+If you use this repository, cite the [implementation report](https://aarvis.github.io/lehome2026/) and the companion OpenPI implementation.

@@ -1,6 +1,6 @@
 # Critic Reranking, PPO Critic, and Dataset Creation
 
-This guide documents the LeHome-side data and training pipeline for the critic reranking and PPO-head experiments described in the production preprint. It assumes OpenPI/pi0.5 model training and serving are handled by the companion OpenPI repository, while this repository handles simulation rollout collection, reward annotation, Monte Carlo targets, critic training, PPO-head training, and evaluation utilities.
+This guide documents the LeHome-side data and training pipeline for the critic reranking and PPO-head experiments described in the [implementation report](https://aarvis.github.io/lehome2026/). It assumes OpenPI/pi0.5 model training and serving are handled by the companion OpenPI repository, while this repository handles simulation rollout collection, reward annotation, Monte Carlo targets, critic training, PPO-head training, and evaluation utilities.
 
 Run commands from the `lehome-challenge` repository root unless noted otherwise.
 

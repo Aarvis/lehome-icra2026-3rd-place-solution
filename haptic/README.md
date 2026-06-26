@@ -1,6 +1,6 @@
 # HaPTIC for LeHome
 
-This repository contains the HaPTIC-based hand-trajectory estimation code used in the LeHome production pipeline to extract camera-frame wrist trajectories from monocular garment-folding videos. In the production preprint, these trajectories are part of the data-unification step that converts human demonstrations into the same end-effector pose convention used by the downstream policy stack.
+This repository contains the HaPTIC-based hand-trajectory estimation code used in the LeHome production pipeline to extract camera-frame wrist trajectories from monocular garment-folding videos. In the [implementation report](https://aarvis.github.io/lehome2026/), these trajectories are part of the data-unification step that converts human demonstrations into the same end-effector pose convention used by the downstream policy stack.
 
 This release focuses on the perception component only:
 
@@ -9,18 +9,18 @@ This release focuses on the perception component only:
 - running higher-throughput parallel inference
 - exporting LeHome-style episode JSON files and camera-pose plots
 
-This repository does not contain the OpenPI policy stack, critic reranking code, or future-latent policy code. Those are companion components described in the production preprint and maintained separately.
+This repository does not contain the OpenPI policy stack, critic reranking code, or future-latent policy code. Those are companion components described in the [implementation report](https://aarvis.github.io/lehome2026/) and maintained separately.
 
 ## Competition Release Links
 
 - Parent repository overview: [LeHome Challenge ICRA 2026 release](../README.md)
-- Implementation article: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
+- Implementation report: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
 - Hugging Face datasets and model weights: [LeHome 2026 3rd place release collection](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
 - Contact: [aakashjarvis1@gmail.com](mailto:aakashjarvis1@gmail.com)
 
-## Relation to the Production Preprint
+## Relation to the Implementation Report
 
-The production preprint describes this repository as the hand-trajectory extraction stage of the broader LeHome pipeline. In that pipeline, this repository is used to:
+The [implementation report](https://aarvis.github.io/lehome2026/) describes this repository as the hand-trajectory extraction stage of the broader LeHome pipeline. In that pipeline, this repository is used to:
 
 1. estimate left and right hand pose trajectories from monocular videos
 2. export per-frame camera-frame wrist translation and orientation
@@ -333,7 +333,7 @@ The most important config files are:
 
 ## Companion OpenPI Policy Stack
 
-The production preprint also discusses policy serving modes that are not implemented in this repository. Those belong to the companion OpenPI-based LeHome policy repo.
+The [implementation report](https://aarvis.github.io/lehome2026/) also discusses policy serving modes that are not implemented in this repository. Those belong to the companion OpenPI-based LeHome policy repo.
 
 Sanitized command patterns from the development notes are:
 
@@ -349,7 +349,7 @@ uv run scripts/serve_policy.py \
 
 ### Critic Reranking Serving
 
-The preprint's critic reranking experiment was an offline simulation reranker layered on top of policy samples. It is not part of this repo and should be documented and served from the companion policy codebase only.
+The implementation report's critic reranking experiment was an offline simulation reranker layered on top of policy samples. It is not part of this repo and should be documented and served from the companion policy codebase only.
 
 ### Future Latent Predictor Serving
 
@@ -377,7 +377,7 @@ uv run scripts/multi_serve_policy.py \
   --policy.dir /path/to/local/checkpoint_dir
 ```
 
-These commands are included here only as sanitized workflow notes because they are referenced by the production preprint. They are not runnable in this repository.
+These commands are included here only as sanitized workflow notes because they are referenced by the [implementation report](https://aarvis.github.io/lehome2026/). They are not runnable in this repository.
 
 ## Citation
 
@@ -387,9 +387,9 @@ If you use this code, cite the original HaPTIC paper:
 @article{ye2025predicting,
   title   = {Predicting 4D Hand Trajectory from Monocular Videos},
   author  = {Ye, Yufei and Feng, Yao and Taheri, Omid and Feng, Haiwen and Tulsiani, Shubham and Black, Michael J.},
-  journal = {arXiv preprint arXiv:2501.08329},
+  journal = {arXiv:2501.08329},
   year    = {2025}
 }
 ```
 
-You may also want to cite the LeHome production preprint separately once its public citation details are finalized.
+You may also want to cite the LeHome [implementation report](https://aarvis.github.io/lehome2026/) separately.

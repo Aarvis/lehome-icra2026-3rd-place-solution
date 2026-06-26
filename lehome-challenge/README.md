@@ -1,6 +1,6 @@
 # LeHome Challenge Simulation, Dataset, and Evaluation Tools
 
-This repository contains the LeHome simulation-side tooling used for the production preprint:
+This repository contains the LeHome simulation-side tooling used for the [implementation report](https://aarvis.github.io/lehome2026/):
 
 **Future-Conditioned Co-Training for Robotic Garment Folding with Limited Teleoperation Data and No Robot Access**
 
@@ -9,7 +9,7 @@ It is the companion environment repository for dataset processing, FK/IK convers
 ## Competition Release Links
 
 - Parent repository overview: [LeHome Challenge ICRA 2026 release](../README.md)
-- Implementation article: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
+- Implementation report: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
 - Hugging Face datasets and model weights: [LeHome 2026 3rd place release collection](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
 - Contact: [aakashjarvis1@gmail.com](mailto:aakashjarvis1@gmail.com)
 
@@ -125,7 +125,7 @@ python Datasets/add_dataset_weights.py \
 
 ## FK/IK and Camera-Frame Pose Workflow
 
-The preprint aligns simulation, real-robot teleoperation, and human demonstrations through a 16D dual-arm camera-frame end-effector pose contract. This repo provides the simulator-side FK/DIK tools used for that contract.
+The implementation report aligns simulation, real-robot teleoperation, and human demonstrations through a 16D dual-arm camera-frame end-effector pose contract. This repo provides the simulator-side FK/DIK tools used for that contract.
 
 Build the FK description from the robot USD/URDF assets:
 
@@ -185,7 +185,7 @@ OpenPI/pi0.5 co-training, future-latent prediction, and model serving are implem
 
 ## Companion OpenPI Workflow
 
-The production preprint uses this repository together with the companion OpenPI release. The OpenPI side provides:
+The [implementation report](https://aarvis.github.io/lehome2026/) uses this repository together with the companion OpenPI release. The OpenPI side provides:
 
 - LeHome JSON-to-LeRobot conversion scripts under `examples/lehome/`
 - LeHome input/output policy mappings
@@ -404,13 +404,13 @@ Commands that exercise the full pipeline require external LeHome assets, process
 
 ## Citation
 
-If this implementation is useful, cite the production preprint once the public citation is available:
+If this implementation is useful, cite the [implementation report](https://aarvis.github.io/lehome2026/):
 
 ```bibtex
 @misc{lehome_future_conditioned_cotraining,
   title = {Future-Conditioned Co-Training for Robotic Garment Folding with Limited Teleoperation Data and No Robot Access},
   author = {Anonymous for public release},
   year = {2026},
-  note = {Preprint citation placeholder}
+  note = {Implementation report: https://aarvis.github.io/lehome2026/}
 }
 ```

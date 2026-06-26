@@ -1,6 +1,6 @@
 # LeHome Human Demonstration Recorder
 
-This repository contains the data-collection application used to record human garment-folding demonstrations for the LeHome Challenge pipeline described in the accompanying production preprint.
+This repository contains the data-collection application used to record human garment-folding demonstrations for the LeHome Challenge pipeline described in the accompanying [implementation report](https://aarvis.github.io/lehome2026/).
 
 It is not a policy-training or policy-serving repository. Its role in the overall pipeline is narrower:
 
@@ -9,12 +9,12 @@ It is not a policy-training or policy-serving repository. Its role in the overal
 - record labeled clips locally on the laptop,
 - export recordings in a structure that can be consumed by downstream dataset-preparation and learning code.
 
-The preprint uses these human recordings as one input to a larger training pipeline that also includes simulation and real-robot teleoperation data. That downstream training stack is intentionally not bundled here.
+The implementation report uses these human recordings as one input to a larger training pipeline that also includes simulation and real-robot teleoperation data. That downstream training stack is intentionally not bundled here.
 
 ## Competition Release Links
 
 - Parent repository overview: [LeHome Challenge ICRA 2026 release](../README.md)
-- Implementation article: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
+- Implementation report: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
 - Hugging Face datasets and model weights: [LeHome 2026 3rd place release collection](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
 - Contact: [aakashjarvis1@gmail.com](mailto:aakashjarvis1@gmail.com)
 
@@ -212,7 +212,7 @@ recordings/.recordings-index.json
 
 ### Expected Downstream Usage
 
-The production pipeline described in the preprint uses these recordings as the raw top-camera human-demonstration source before later stages such as:
+The production pipeline described in the [implementation report](https://aarvis.github.io/lehome2026/) uses these recordings as the raw top-camera human-demonstration source before later stages such as:
 
 - pose extraction
 - camera-frame alignment
@@ -299,7 +299,7 @@ python .\count_video_frames.py .\recordings\example-garment\clip.mp4
 - To reproduce recording behavior, use the same phone model, camera, resolution, FPS, and lighting setup across sessions.
 - The app currently exposes only back-camera recording options from the phone companion.
 - The browser records the decoded preview stream and saves on the laptop; therefore final codec/container depends on whether `ffmpeg` is available.
-- The production preprint uses these recorded clips as raw inputs, not as the final training-ready dataset.
+- The implementation report uses these recorded clips as raw inputs, not as the final training-ready dataset.
 
 ## Files Not Included In The Public Release
 
@@ -337,7 +337,7 @@ python .\decode_h265_to_1080p30_lossless.py --help
 
 ## Citation
 
-Citation details should be updated once the final public preprint or paper reference is fixed.
+Citation details should point to the public implementation report.
 
 Placeholder:
 
@@ -346,6 +346,6 @@ Placeholder:
   title        = {LeHome Human Demonstration Recorder},
   author       = {Anonymous},
   year         = {2026},
-  note         = {Code release accompanying the LeHome production preprint}
+  note         = {Code release accompanying the LeHome implementation report: https://aarvis.github.io/lehome2026/}
 }
 ```
