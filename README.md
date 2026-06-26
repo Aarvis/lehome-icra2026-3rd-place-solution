@@ -10,7 +10,7 @@ The production preprint should be treated as the main narrative guide for this r
 
 ## Quick Links
 
-- Implementation article: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
+- Implementation article: [Pushing Robotic Garment Folding Further with Limited Teleop Data and No Robot Access](https://aarvis.github.io/lehome2026/)
 - Hugging Face datasets and model weights: [LeHome 2026 3rd place release collection](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
 - Contact: [aakashjarvis1@gmail.com](mailto:aakashjarvis1@gmail.com)
 
@@ -43,7 +43,6 @@ The production preprint should be treated as the main narrative guide for this r
 ### Model Weights
 
 - Main policy checkpoints: [LeHome 2026 datasets and weights](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
-- HaPTIC perception checkpoints: [LeHome 2026 datasets and weights](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
 - Auxiliary or future-latent checkpoints: [LeHome 2026 datasets and weights](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
 
 ## Scope Of This Repository
