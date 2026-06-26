@@ -14,10 +14,9 @@ This repository does not contain the OpenPI policy stack, critic reranking code,
 ## Competition Release Links
 
 - Parent repository overview: [LeHome Challenge ICRA 2026 release](../README.md)
-- Production preprint: [Hosted project page](https://<ADD_PRODUCTION_PREPRINT_URL>)
-- Hugging Face datasets: [Trajectory extraction data release](https://huggingface.co/datasets/<ADD_HAPTIC_DATASET_PATH>)
-- Hugging Face model weights: [HaPTIC checkpoints](https://huggingface.co/<ADD_HAPTIC_MODEL_PATH>)
-- Contact: [contact@your-domain.com](mailto:contact@your-domain.com)
+- Implementation article: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
+- Hugging Face datasets and model weights: [LeHome 2026 3rd place release collection](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
+- Contact: [aakashjarvis1@gmail.com](mailto:aakashjarvis1@gmail.com)
 
 ## Relation to the Production Preprint
 

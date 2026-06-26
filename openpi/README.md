@@ -19,10 +19,9 @@ This release is LeHome-focused. Heavy upstream `third_party` submodules and gene
 ## Competition Release Links
 
 - Parent repository overview: [LeHome Challenge ICRA 2026 release](../README.md)
-- Production preprint: [Hosted project page](https://<ADD_PRODUCTION_PREPRINT_URL>)
-- Hugging Face datasets: [Training datasets](https://huggingface.co/datasets/<ADD_DATASET_PATH>)
-- Hugging Face model weights: [OpenPI-based checkpoints](https://huggingface.co/<ADD_MODEL_PATH>)
-- Contact: [contact@your-domain.com](mailto:contact@your-domain.com)
+- Implementation article: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
+- Hugging Face datasets and model weights: [LeHome 2026 3rd place release collection](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
+- Contact: [aakashjarvis1@gmail.com](mailto:aakashjarvis1@gmail.com)
 
 ## Repository Layout
 

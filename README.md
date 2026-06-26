@@ -10,10 +10,9 @@ The production preprint should be treated as the main narrative guide for this r
 
 ## Quick Links
 
-- Production preprint: [Hosted project page](https://<ADD_PRODUCTION_PREPRINT_URL>)
-- Contact: [contact@your-domain.com](mailto:contact@your-domain.com)
-- Hugging Face datasets: [Dataset collection](https://huggingface.co/datasets/<ADD_DATASET_PATH>)
-- Hugging Face model weights: [Model collection](https://huggingface.co/<ADD_MODEL_PATH>)
+- Implementation article: [Future-Conditioned Co-Training for Robotic Garment Folding](https://aarvis.github.io/lehome2026/)
+- Hugging Face datasets and model weights: [LeHome 2026 3rd place release collection](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
+- Contact: [aakashjarvis1@gmail.com](mailto:aakashjarvis1@gmail.com)
 
 ## Repository Map
 
@@ -27,7 +26,7 @@ The production preprint should be treated as the main narrative guide for this r
 
 ## How To Read This Release
 
-1. Start with the [production preprint](https://<ADD_PRODUCTION_PREPRINT_URL>) for the research framing, claims, results, and limitations.
+1. Start with the [implementation article](https://aarvis.github.io/lehome2026/) for the research framing, claims, results, and limitations.
 2. Read [lehome-challenge](./lehome-challenge) to understand the challenge environment, evaluation flow, and pose-conversion tooling.
 3. Read [openpi](./openpi) for the main policy training and serving implementation.
 4. Use [dataset_prep_and_tests](./dataset_prep_and_tests) to trace how simulation, real-robot, and pretrain datasets were prepared for training.
@@ -37,15 +36,15 @@ The production preprint should be treated as the main narrative guide for this r
 
 ### Datasets
 
-- Main dataset collection: [Hugging Face datasets](https://huggingface.co/datasets/<ADD_DATASET_PATH>)
-- Human demonstrations dataset: [Human recordings release](https://huggingface.co/datasets/<ADD_HUMAN_DATASET_PATH>)
-- Processed training datasets: [Prepared LeHome datasets](https://huggingface.co/datasets/<ADD_PROCESSED_DATASET_PATH>)
+- Main dataset collection: [LeHome 2026 datasets and weights](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
+- Human demonstrations dataset: [LeHome 2026 datasets and weights](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
+- Processed training datasets: [LeHome 2026 datasets and weights](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
 
 ### Model Weights
 
-- Main policy checkpoints: [Hugging Face model weights](https://huggingface.co/<ADD_MODEL_PATH>)
-- HaPTIC perception checkpoints: [HaPTIC weights](https://huggingface.co/<ADD_HAPTIC_MODEL_PATH>)
-- Auxiliary or future-latent checkpoints: [Additional weights](https://huggingface.co/<ADD_AUX_MODEL_PATH>)
+- Main policy checkpoints: [LeHome 2026 datasets and weights](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
+- HaPTIC perception checkpoints: [LeHome 2026 datasets and weights](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
+- Auxiliary or future-latent checkpoints: [LeHome 2026 datasets and weights](https://huggingface.co/collections/aarvis/dum-e-lehome2026-3rd-place-datasets-and-weights)
 
 ## Scope Of This Repository
 
@@ -63,6 +62,6 @@ Large, private, or non-redistributable artifacts are expected to be hosted exter
 
 For questions about the release, collaboration, or artifact access, use:
 
-- Email: [contact@your-domain.com](mailto:contact@your-domain.com)
+- Email: [aakashjarvis1@gmail.com](mailto:aakashjarvis1@gmail.com)
 
-Replace the placeholder URLs and email address in this README and the component READMEs before publishing.
+For artifact-specific access details, use the Hugging Face collection linked above.
